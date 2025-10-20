@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename local variable &apos;r&apos; in &apos;Sorting.DivideTheArray.main(...)&apos; to &apos;R&apos;&#x0D;&#x0A;- Original project: &apos;DSA&apos;&#x0D;&#x0A;- Original element: &apos;Sorting.DivideTheArray.main(String[]).r&apos;&#x0D;&#x0A;- Renamed element: &apos;r&apos;&#x0D;&#x0A;- Update references to refactored element" description="Rename local variable &apos;r&apos;" id="org.eclipse.jdt.ui.rename.local.variable" input="/src&lt;Sorting{DivideTheArray.java[DivideTheArray~main~\[QString;@r!241!285!247!247!\[I!0!false" name="R" references="true" stamp="1696133141314" version="1.0"/>
+</session>

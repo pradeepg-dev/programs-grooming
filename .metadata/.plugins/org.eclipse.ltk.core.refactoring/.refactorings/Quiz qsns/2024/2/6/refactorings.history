@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename field &apos;d&apos; in &apos;com.corejava.MyThreadd&apos; to &apos;d1&apos;&#x0D;&#x0A;- Original project: &apos;Quiz qsns&apos;&#x0D;&#x0A;- Original element: &apos;com.corejava.MyThreadd.d&apos;&#x0D;&#x0A;- Renamed element: &apos;com.corejava.MyThreadd.d1&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" delegate="false" deprecate="false" description="Rename field &apos;d&apos;" flags="589830" getter="false" id="org.eclipse.jdt.ui.rename.field" input="/src&lt;com.corejava{A.java[MyThreadd^d" name="d1" references="true" setter="false" stamp="1707389145538" textual="false" version="1.0"/>
+</session>

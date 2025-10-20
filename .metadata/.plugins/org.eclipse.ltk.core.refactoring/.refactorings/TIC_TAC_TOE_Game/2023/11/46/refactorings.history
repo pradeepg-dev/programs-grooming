@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename local variable &apos;j&apos; in &apos;org.pradeep.TicTocToe.checkRowWin()&apos; to &apos;i&apos;&#x0D;&#x0A;- Original project: &apos;TIC_TAC_TOE_Game&apos;&#x0D;&#x0A;- Original element: &apos;org.pradeep.TicTocToe.checkRowWin().j&apos;&#x0D;&#x0A;- Renamed element: &apos;j&apos;&#x0D;&#x0A;- Update references to refactored element" description="Rename local variable &apos;j&apos;" id="org.eclipse.jdt.ui.rename.local.variable" input="/src&lt;org.pradeep{LaunchGame.java[TicTocToe~checkRowWin@j!528!534!532!532!I!0!false" name="i" references="true" stamp="1700215187853" version="1.0"/>
+</session>

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename local variable &apos;m&apos; in &apos;Grooming.ForUniqueArraySai.main(...)&apos; to &apos;j&apos;&#x0D;&#x0A;- Original project: &apos;SathishSir&apos;&#x0D;&#x0A;- Original element: &apos;Grooming.ForUniqueArraySai.main(String[]).m&apos;&#x0D;&#x0A;- Renamed element: &apos;m&apos;&#x0D;&#x0A;- Update references to refactored element" description="Rename local variable &apos;m&apos;" id="org.eclipse.jdt.ui.rename.local.variable" input="/src&lt;Grooming{ForUniqueArraySai.java[ForUniqueArraySai~main~\[QString;@m!267!274!271!271!I!0!false" name="j" references="true" stamp="1705931834579" version="1.0"/>
+</session>

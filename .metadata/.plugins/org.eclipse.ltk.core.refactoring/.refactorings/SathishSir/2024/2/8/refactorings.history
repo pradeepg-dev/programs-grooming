@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename local variable &apos;integerArrayList&apos; in &apos;org.collections.AL.main(...)&apos; to &apos;al&apos;&#x0D;&#x0A;- Original project: &apos;SathishSir&apos;&#x0D;&#x0A;- Original element: &apos;org.collections.AL.main(String[]).integerArrayList&apos;&#x0D;&#x0A;- Renamed element: &apos;integerArrayList&apos;&#x0D;&#x0A;- Update references to refactored element" description="Rename local variable &apos;integerArrayList&apos;" id="org.eclipse.jdt.ui.rename.local.variable" input="/src&lt;org.collections{AL.java[AL~main~\[QString;@integerArrayList!161!216!180!195!QArrayList\&lt;QInteger;&gt;;!0!false" name="al" references="true" stamp="1708502108133" version="1.0"/>
+</session>
